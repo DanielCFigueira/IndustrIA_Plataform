@@ -1,0 +1,31 @@
+echo "# Ambiente virtual
+.venv/
+
+# Dados brutos e processados
+data/
+
+# Modelos treinados
+models/*.pkl
+models/*.onnx
+models/*.pt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Variáveis de ambiente
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# MLflow
+mlruns/
+
+# YData Profiling
+*.html
+
+# OS
+.DS_Store
+Thumbs.db" > .gitignore
