@@ -1,31 +1,29 @@
-echo "# Ambiente virtual
+# Ambiente virtual
 .venv/
-
-# Dados brutos e processados
-data/
-
-# Modelos treinados
-models/*.pkl
-models/*.onnx
-models/*.pt
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Variáveis de ambiente
-.env
 
 # Cache Python
 __pycache__/
 *.pyc
 *.pyo
 
-# MLflow
-mlruns/
+# Variáveis de ambiente (IMPORTANTE: Mantenha ignorado!)
+.env
 
-# YData Profiling
-*.html
+# Jupyter checkpoints
+.ipynb_checkpoints/
 
 # OS
 .DS_Store
-Thumbs.db" > .gitignore
+Thumbs.db
+
+# MLflow
+mlruns/
+
+# YData Profiling (se forem relatórios gerados automaticamente)
+*.html
+
+# Modelos (Mantemos o padrão de ignorar binários pesados, 
+# mas se quiser enviar algum específico, use !modelo_final.pkl)
+models/*.pkl
+models/*.onnx
+models/*.pt
