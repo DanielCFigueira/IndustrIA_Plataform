@@ -1,0 +1,31 @@
+# Ambiente virtual
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variáveis de ambiente (IMPORTANTE: Mantenha ignorado!)
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MLflow
+mlruns/
+
+# YData Profiling (se forem relatórios gerados automaticamente)
+*.html
+
+# Modelos (Mantemos o padrão de ignorar binários pesados, 
+# mas se quiser enviar algum específico, use !modelo_final.pkl)
+models/*.pkl
+models/*.onnx
+models/*.pt
+
+data/
